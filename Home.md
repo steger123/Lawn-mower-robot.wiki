@@ -2,6 +2,7 @@
 
 If somebody starting to be involved more seriously in robotic applications,
 quickly can end up with this scenario, which happened with me:
+
 ![alt text](https://github.com/steger123/Lawn-mower-robot/blob/master/01_Pictures/99_GitHub/chaos%20of%20wires_small.jpg)
 
 A bunch of wires and after one day hardly remember, where the wire starting and ending.
